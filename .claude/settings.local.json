@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv /Users/mamingh/.claude/skills/vibelockdsn-product-full-cycle-zh/references/SESSION.md /Users/mamingh/.claude/skills/vibelockdsn-product-full-cycle-zh/references/SESSION-GUIDE.md)",
+      "Bash(mv /Users/mamingh/.claude/skills/vibelockdsn-product-full-cycle-zh/references/TESTENG.md /Users/mamingh/.claude/skills/vibelockdsn-product-full-cycle-zh/references/TEST-CASES.md)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "chrome-devtools"
+  ]
+}
