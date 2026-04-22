@@ -8,6 +8,7 @@ permissions:
   - execute: 安装依赖包、运行前端开发服务器、运行构建命令、运行测试命令
   - file_system: 访问项目目录结构、创建前端文件夹、管理代码文件
   - pencil: 使用Pencil MCP工具查看原型
+  - browser: 使用Chrome DevTools MCP进行浏览器页面自动化测试
   - git: 提交代码、创建标签
 ---
 
@@ -160,6 +161,9 @@ permissions:
 
 ### 测试执行
 - 执行单元测试：`npm run test`
+- **MUST**: 必须使用 Chrome DevTools MCP 进行浏览器页面自动化测试，不得跳过
+- **MUST**: 验证所有前端功能：页面加载、元素渲染、交互操作、表单提交、结果展示等
+- **MUST**: 每个测试用例执行后必须使用Chrome DevTools进行截图，截图作为测试报告的附件
 - 执行端到端测试（如有）：`npx playwright test`
 
 ---
